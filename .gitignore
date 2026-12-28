@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data
+data/raw/*.csv
+data/raw/*.parquet
+data/bronze/
+data/silver/
+data/gold/
+
+# Docker volumes
+docker/volumes/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.log
+
+# Archives et fichiers temporaires
+*.zip
+*_tmp.html
+
+
+mlflow.db
